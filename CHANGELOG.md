@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.12](https://github.com/equinor/videx-wellog/compare/v1.6.11...v1.6.12) (2026-12-04)
+
+
+### Bug Fixes
+
+* **npm:** bump cross-spawn from 7.0.6 to 7.1.2 ([#612](https://github.com/equinor/videx-wellog/issues/612)) ([9467046](https://github.com/equinor/videx-wellog/commit/94670463dd638d352533473cb0770a80737560b3))
+* **npm:** bump terser from 5.18.1 to 5.51.4 ([#610](https://github.com/equinor/videx-wellog/issues/610)) ([141d725](https://github.com/equinor/videx-wellog/commit/141d725971c215c52de93654f915c723e573a1eb))
+
 ## [1.6.11](https://github.com/equinor/videx-wellog/compare/v1.6.10...v1.6.11) (2026-11-24)
 
 
