@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.13](https://github.com/equinor/videx-wellog/compare/v1.6.12...v1.6.13) (2026-12-17)
+
+
+### Bug Fixes
+
+* **npm:** bump vite from 8.3.4 to 8.4.4 in /examples/storybook ([#616](https://github.com/equinor/videx-wellog/issues/616)) ([36d662a](https://github.com/equinor/videx-wellog/commit/36d662a0ca5a4e9eac6d7d1c95e4cd3ea33f0aaa))
+* **npm:** bump vite from 8.3.5 to 8.4.4 ([#617](https://github.com/equinor/videx-wellog/issues/617)) ([ba9cb60](https://github.com/equinor/videx-wellog/commit/ba9cb600b5e5d57c43da2a785668eb238c19dc94))
+
 ## [1.6.12](https://github.com/equinor/videx-wellog/compare/v1.6.11...v1.6.12) (2026-12-04)
 
 
