@@ -13,10 +13,10 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@storybook/builder-vite": "^10.6.0",
-    "@storybook/html": "^10.6.0",
-    "@storybook/html-vite": "^10.6.0",
-    "storybook": "^10.6.0",
+    "@storybook/builder-vite": "^11.0.5",
+    "@storybook/html": "^11.0.5",
+    "@storybook/html-vite": "^11.0.5",
+    "storybook": "^11.0.5",
     "vite-plugin-glsl": "^1.6.1"
   },
   "dependencies": {
