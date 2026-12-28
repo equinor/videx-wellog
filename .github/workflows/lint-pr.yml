@@ -15,6 +15,6 @@ jobs:
     name: Lint PR Title
     permissions:
       contents: read
-    uses: equinor/ops-actions/.github/workflows/commitlint.yml@c27f515e0c14fd87b41d29d04e8b4d9e8082e63a # 9.44.3
+    uses: equinor/ops-actions/.github/workflows/commitlint.yml@35dbfde978e6083f2d4cf0b5a45435be5eb69c6d # 9.44.4
     with:
       message: ${{ github.event.pull_request.title }}
